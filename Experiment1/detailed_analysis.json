@@ -1,0 +1,876 @@
+{
+  "summary": {
+    "total_images": 441,
+    "num_classes": 97,
+    "num_detected_noisy": 50,
+    "rank_50_score": 10.9902,
+    "rank_51_score": 1.7473,
+    "models": [
+      {
+        "key": "clip_vit_b32",
+        "display_name": "CLIP ViT-B/32",
+        "repo_id": "openai/clip-vit-base-patch32",
+        "weight": 0.15,
+        "elapsed_sec": 129.83
+      },
+      {
+        "key": "clip_vit_l14_336",
+        "display_name": "CLIP ViT-L/14@336",
+        "repo_id": "openai/clip-vit-large-patch14-336",
+        "weight": 0.35,
+        "elapsed_sec": 9.54
+      },
+      {
+        "key": "siglip_so400m_384",
+        "display_name": "SigLIP SO400M@384",
+        "repo_id": "google/siglip-so400m-patch14-384",
+        "weight": 0.5,
+        "elapsed_sec": 10.61
+      }
+    ]
+  },
+  "noisy_images_ranked": [
+    {
+      "rank": 1,
+      "filename": "n02490219_6536.JPEG",
+      "noisy_label": "ground beetle, carabid beetle",
+      "true_label": "marmoset",
+      "ensemble_noise_score": 23.8442,
+      "annotated_label_prob": 0.0,
+      "true_label_prob": 0.990099,
+      "annotated_rank": 95,
+      "per_model_predictions": {
+        "clip_vit_b32": "marmoset",
+        "clip_vit_l14_336": "marmoset",
+        "siglip_so400m_384": "marmoset"
+      }
+    },
+    {
+      "rank": 2,
+      "filename": "n02111277_6971.JPEG",
+      "noisy_label": "organ, pipe organ",
+      "true_label": "Newfoundland, Newfoundland dog",
+      "ensemble_noise_score": 21.9292,
+      "annotated_label_prob": 0.0,
+      "true_label_prob": 0.998588,
+      "annotated_rank": 91,
+      "per_model_predictions": {
+        "clip_vit_b32": "Newfoundland, Newfoundland dog",
+        "clip_vit_l14_336": "Newfoundland, Newfoundland dog",
+        "siglip_so400m_384": "Newfoundland, Newfoundland dog"
+      }
+    },
+    {
+      "rank": 3,
+      "filename": "n02112137_18078.JPEG",
+      "noisy_label": "black and gold garden spider, Argiope aurantia",
+      "true_label": "chow, chow chow",
+      "ensemble_noise_score": 21.8034,
+      "annotated_label_prob": 0.0,
+      "true_label_prob": 0.995714,
+      "annotated_rank": 97,
+      "per_model_predictions": {
+        "clip_vit_b32": "chow, chow chow",
+        "clip_vit_l14_336": "chow, chow chow",
+        "siglip_so400m_384": "chow, chow chow"
+      }
+    },
+    {
+      "rank": 4,
+      "filename": "n03633091_5578.JPEG",
+      "noisy_label": "Angora, Angora rabbit",
+      "true_label": "ladle",
+      "ensemble_noise_score": 20.8522,
+      "annotated_label_prob": 0.0,
+      "true_label_prob": 0.998302,
+      "annotated_rank": 96,
+      "per_model_predictions": {
+        "clip_vit_b32": "ladle",
+        "clip_vit_l14_336": "ladle",
+        "siglip_so400m_384": "ladle"
+      }
+    },
+    {
+      "rank": 5,
+      "filename": "n02105641_12123.JPEG",
+      "noisy_label": "European fire salamander, Salamandra salamandra",
+      "true_label": "Old English sheepdog, bobtail",
+      "ensemble_noise_score": 20.4281,
+      "annotated_label_prob": 0.0,
+      "true_label_prob": 0.968163,
+      "annotated_rank": 94,
+      "per_model_predictions": {
+        "clip_vit_b32": "Old English sheepdog, bobtail",
+        "clip_vit_l14_336": "Old English sheepdog, bobtail",
+        "siglip_so400m_384": "Old English sheepdog, bobtail"
+      }
+    },
+    {
+      "rank": 6,
+      "filename": "n01796340_20055.JPEG",
+      "noisy_label": "container ship, containership, container vessel",
+      "true_label": "ptarmigan",
+      "ensemble_noise_score": 20.3278,
+      "annotated_label_prob": 0.0,
+      "true_label_prob": 0.99992,
+      "annotated_rank": 87,
+      "per_model_predictions": {
+        "clip_vit_b32": "ptarmigan",
+        "clip_vit_l14_336": "ptarmigan",
+        "siglip_so400m_384": "ptarmigan"
+      }
+    },
+    {
+      "rank": 7,
+      "filename": "n01843383_6585.JPEG",
+      "noisy_label": "ptarmigan",
+      "true_label": "toucan",
+      "ensemble_noise_score": 20.1001,
+      "annotated_label_prob": 0.0,
+      "true_label_prob": 0.997201,
+      "annotated_rank": 90,
+      "per_model_predictions": {
+        "clip_vit_b32": "toucan",
+        "clip_vit_l14_336": "toucan",
+        "siglip_so400m_384": "toucan"
+      }
+    },
+    {
+      "rank": 8,
+      "filename": "n02497673_3518.JPEG",
+      "noisy_label": "Blenheim spaniel",
+      "true_label": "Madagascar cat, ring-tailed lemur, Lemur catta",
+      "ensemble_noise_score": 19.6721,
+      "annotated_label_prob": 0.0,
+      "true_label_prob": 0.984815,
+      "annotated_rank": 94,
+      "per_model_predictions": {
+        "clip_vit_b32": "Madagascar cat, ring-tailed lemur, Lemur catta",
+        "clip_vit_l14_336": "Madagascar cat, ring-tailed lemur, Lemur catta",
+        "siglip_so400m_384": "Madagascar cat, ring-tailed lemur, Lemur catta"
+      }
+    },
+    {
+      "rank": 9,
+      "filename": "n02951358_11450.JPEG",
+      "noisy_label": "marmoset",
+      "true_label": "canoe",
+      "ensemble_noise_score": 19.5189,
+      "annotated_label_prob": 0.0,
+      "true_label_prob": 0.996103,
+      "annotated_rank": 96,
+      "per_model_predictions": {
+        "clip_vit_b32": "canoe",
+        "clip_vit_l14_336": "canoe",
+        "siglip_so400m_384": "canoe"
+      }
+    },
+    {
+      "rank": 10,
+      "filename": "n03854065_64701.JPEG",
+      "noisy_label": "wok",
+      "true_label": "organ, pipe organ",
+      "ensemble_noise_score": 19.2212,
+      "annotated_label_prob": 0.0,
+      "true_label_prob": 0.999963,
+      "annotated_rank": 77,
+      "per_model_predictions": {
+        "clip_vit_b32": "organ, pipe organ",
+        "clip_vit_l14_336": "organ, pipe organ",
+        "siglip_so400m_384": "organ, pipe organ"
+      }
+    },
+    {
+      "rank": 11,
+      "filename": "n04141076_42764.JPEG",
+      "noisy_label": "ptarmigan",
+      "true_label": "sax, saxophone",
+      "ensemble_noise_score": 19.1221,
+      "annotated_label_prob": 0.0,
+      "true_label_prob": 0.998486,
+      "annotated_rank": 96,
+      "per_model_predictions": {
+        "clip_vit_b32": "sax, saxophone",
+        "clip_vit_l14_336": "sax, saxophone",
+        "siglip_so400m_384": "sax, saxophone"
+      }
+    },
+    {
+      "rank": 12,
+      "filename": "n07880968_6174.JPEG",
+      "noisy_label": "black and gold garden spider, Argiope aurantia",
+      "true_label": "burrito",
+      "ensemble_noise_score": 18.9512,
+      "annotated_label_prob": 0.0,
+      "true_label_prob": 0.995297,
+      "annotated_rank": 97,
+      "per_model_predictions": {
+        "clip_vit_b32": "burrito",
+        "clip_vit_l14_336": "burrito",
+        "siglip_so400m_384": "burrito"
+      }
+    },
+    {
+      "rank": 13,
+      "filename": "n01773157_1520.JPEG",
+      "noisy_label": "container ship, containership, container vessel",
+      "true_label": "black and gold garden spider, Argiope aurantia",
+      "ensemble_noise_score": 18.9397,
+      "annotated_label_prob": 0.0,
+      "true_label_prob": 0.997364,
+      "annotated_rank": 68,
+      "per_model_predictions": {
+        "clip_vit_b32": "black and gold garden spider, Argiope aurantia",
+        "clip_vit_l14_336": "black and gold garden spider, Argiope aurantia",
+        "siglip_so400m_384": "black and gold garden spider, Argiope aurantia"
+      }
+    },
+    {
+      "rank": 14,
+      "filename": "n03208938_5977.JPEG",
+      "noisy_label": "castle",
+      "true_label": "disk brake, disc brake",
+      "ensemble_noise_score": 18.6457,
+      "annotated_label_prob": 0.0,
+      "true_label_prob": 0.999759,
+      "annotated_rank": 94,
+      "per_model_predictions": {
+        "clip_vit_b32": "disk brake, disc brake",
+        "clip_vit_l14_336": "disk brake, disc brake",
+        "siglip_so400m_384": "disk brake, disc brake"
+      }
+    },
+    {
+      "rank": 15,
+      "filename": "n01753488_6703.JPEG",
+      "noisy_label": "Newfoundland, Newfoundland dog",
+      "true_label": "horned viper, cerastes, sand viper, horned asp, Cerastes cornutus",
+      "ensemble_noise_score": 18.4206,
+      "annotated_label_prob": 0.0,
+      "true_label_prob": 0.989809,
+      "annotated_rank": 97,
+      "per_model_predictions": {
+        "clip_vit_b32": "horned viper, cerastes, sand viper, horned asp, Cerastes cornutus",
+        "clip_vit_l14_336": "horned viper, cerastes, sand viper, horned asp, Cerastes cornutus",
+        "siglip_so400m_384": "horned viper, cerastes, sand viper, horned asp, Cerastes cornutus"
+      }
+    },
+    {
+      "rank": 16,
+      "filename": "n01774384_3946.JPEG",
+      "noisy_label": "scale, weighing machine",
+      "true_label": "black widow, Latrodectus mactans",
+      "ensemble_noise_score": 18.1248,
+      "annotated_label_prob": 0.0,
+      "true_label_prob": 0.999149,
+      "annotated_rank": 44,
+      "per_model_predictions": {
+        "clip_vit_b32": "black widow, Latrodectus mactans",
+        "clip_vit_l14_336": "black widow, Latrodectus mactans",
+        "siglip_so400m_384": "black widow, Latrodectus mactans"
+      }
+    },
+    {
+      "rank": 17,
+      "filename": "n02167151_11226.JPEG",
+      "noisy_label": "barn",
+      "true_label": "ground beetle, carabid beetle",
+      "ensemble_noise_score": 17.6156,
+      "annotated_label_prob": 0.0,
+      "true_label_prob": 0.987031,
+      "annotated_rank": 73,
+      "per_model_predictions": {
+        "clip_vit_b32": "ground beetle, carabid beetle",
+        "clip_vit_l14_336": "ground beetle, carabid beetle",
+        "siglip_so400m_384": "ground beetle, carabid beetle"
+      }
+    },
+    {
+      "rank": 18,
+      "filename": "n01818515_8964.JPEG",
+      "noisy_label": "harvestman, daddy longlegs, Phalangium opilio",
+      "true_label": "macaw",
+      "ensemble_noise_score": 17.4769,
+      "annotated_label_prob": 0.0,
+      "true_label_prob": 0.993858,
+      "annotated_rank": 93,
+      "per_model_predictions": {
+        "clip_vit_b32": "macaw",
+        "clip_vit_l14_336": "macaw",
+        "siglip_so400m_384": "macaw"
+      }
+    },
+    {
+      "rank": 19,
+      "filename": "n04505470_1694.JPEG",
+      "noisy_label": "black and gold garden spider, Argiope aurantia",
+      "true_label": "typewriter keyboard",
+      "ensemble_noise_score": 17.2784,
+      "annotated_label_prob": 0.0,
+      "true_label_prob": 0.995983,
+      "annotated_rank": 92,
+      "per_model_predictions": {
+        "clip_vit_b32": "typewriter keyboard",
+        "clip_vit_l14_336": "typewriter keyboard",
+        "siglip_so400m_384": "typewriter keyboard"
+      }
+    },
+    {
+      "rank": 20,
+      "filename": "n07754684_33567.JPEG",
+      "noisy_label": "European fire salamander, Salamandra salamandra",
+      "true_label": "jackfruit, jak, jack",
+      "ensemble_noise_score": 16.8871,
+      "annotated_label_prob": 0.0,
+      "true_label_prob": 0.960322,
+      "annotated_rank": 96,
+      "per_model_predictions": {
+        "clip_vit_b32": "jackfruit, jak, jack",
+        "clip_vit_l14_336": "jackfruit, jak, jack",
+        "siglip_so400m_384": "jackfruit, jak, jack"
+      }
+    },
+    {
+      "rank": 21,
+      "filename": "n07584110_3022.JPEG",
+      "noisy_label": "black and gold garden spider, Argiope aurantia",
+      "true_label": "consomme",
+      "ensemble_noise_score": 16.6564,
+      "annotated_label_prob": 0.0,
+      "true_label_prob": 0.997372,
+      "annotated_rank": 85,
+      "per_model_predictions": {
+        "clip_vit_b32": "consomme",
+        "clip_vit_l14_336": "consomme",
+        "siglip_so400m_384": "consomme"
+      }
+    },
+    {
+      "rank": 22,
+      "filename": "n03763968_12741.JPEG",
+      "noisy_label": "black and gold garden spider, Argiope aurantia",
+      "true_label": "military uniform",
+      "ensemble_noise_score": 16.6556,
+      "annotated_label_prob": 0.0,
+      "true_label_prob": 0.982966,
+      "annotated_rank": 96,
+      "per_model_predictions": {
+        "clip_vit_b32": "military uniform",
+        "clip_vit_l14_336": "military uniform",
+        "siglip_so400m_384": "military uniform"
+      }
+    },
+    {
+      "rank": 23,
+      "filename": "n02965783_3501.JPEG",
+      "noisy_label": "black widow, Latrodectus mactans",
+      "true_label": "car mirror",
+      "ensemble_noise_score": 16.5576,
+      "annotated_label_prob": 0.0,
+      "true_label_prob": 0.999142,
+      "annotated_rank": 89,
+      "per_model_predictions": {
+        "clip_vit_b32": "car mirror",
+        "clip_vit_l14_336": "car mirror",
+        "siglip_so400m_384": "car mirror"
+      }
+    },
+    {
+      "rank": 24,
+      "filename": "n03218198_598.JPEG",
+      "noisy_label": "container ship, containership, container vessel",
+      "true_label": "dogsled, dog sled, dog sleigh",
+      "ensemble_noise_score": 16.5315,
+      "annotated_label_prob": 0.0,
+      "true_label_prob": 0.999844,
+      "annotated_rank": 54,
+      "per_model_predictions": {
+        "clip_vit_b32": "dogsled, dog sled, dog sleigh",
+        "clip_vit_l14_336": "dogsled, dog sled, dog sleigh",
+        "siglip_so400m_384": "dogsled, dog sled, dog sleigh"
+      }
+    },
+    {
+      "rank": 25,
+      "filename": "n02486261_7715.JPEG",
+      "noisy_label": "parachute, chute",
+      "true_label": "patas, hussar monkey, Erythrocebus patas",
+      "ensemble_noise_score": 16.3554,
+      "annotated_label_prob": 0.0,
+      "true_label_prob": 0.912907,
+      "annotated_rank": 75,
+      "per_model_predictions": {
+        "clip_vit_b32": "patas, hussar monkey, Erythrocebus patas",
+        "clip_vit_l14_336": "patas, hussar monkey, Erythrocebus patas",
+        "siglip_so400m_384": "patas, hussar monkey, Erythrocebus patas"
+      }
+    },
+    {
+      "rank": 26,
+      "filename": "n04141076_42138.JPEG",
+      "noisy_label": "Blenheim spaniel",
+      "true_label": "sax, saxophone",
+      "ensemble_noise_score": 15.9944,
+      "annotated_label_prob": 0.0,
+      "true_label_prob": 0.999449,
+      "annotated_rank": 73,
+      "per_model_predictions": {
+        "clip_vit_b32": "sax, saxophone",
+        "clip_vit_l14_336": "sax, saxophone",
+        "siglip_so400m_384": "sax, saxophone"
+      }
+    },
+    {
+      "rank": 27,
+      "filename": "n04398044_6461.JPEG",
+      "noisy_label": "black widow, Latrodectus mactans",
+      "true_label": "teapot",
+      "ensemble_noise_score": 15.9721,
+      "annotated_label_prob": 0.0,
+      "true_label_prob": 0.974241,
+      "annotated_rank": 96,
+      "per_model_predictions": {
+        "clip_vit_b32": "teapot",
+        "clip_vit_l14_336": "teapot",
+        "siglip_so400m_384": "teapot"
+      }
+    },
+    {
+      "rank": 28,
+      "filename": "n04372370_15845.JPEG",
+      "noisy_label": "ground beetle, carabid beetle",
+      "true_label": "switch, electric switch, electrical switch",
+      "ensemble_noise_score": 15.9587,
+      "annotated_label_prob": 0.0,
+      "true_label_prob": 0.972004,
+      "annotated_rank": 90,
+      "per_model_predictions": {
+        "clip_vit_b32": "switch, electric switch, electrical switch",
+        "clip_vit_l14_336": "switch, electric switch, electrical switch",
+        "siglip_so400m_384": "switch, electric switch, electrical switch"
+      }
+    },
+    {
+      "rank": 29,
+      "filename": "n02397096_923.JPEG",
+      "noisy_label": "container ship, containership, container vessel",
+      "true_label": "warthog",
+      "ensemble_noise_score": 15.9496,
+      "annotated_label_prob": 0.0,
+      "true_label_prob": 0.829145,
+      "annotated_rank": 95,
+      "per_model_predictions": {
+        "clip_vit_b32": "warthog",
+        "clip_vit_l14_336": "warthog",
+        "siglip_so400m_384": "warthog"
+      }
+    },
+    {
+      "rank": 30,
+      "filename": "n01753488_7741.JPEG",
+      "noisy_label": "Ibizan hound, Ibizan Podenco",
+      "true_label": "horned viper, cerastes, sand viper, horned asp, Cerastes cornutus",
+      "ensemble_noise_score": 15.5588,
+      "annotated_label_prob": 0.0,
+      "true_label_prob": 0.999622,
+      "annotated_rank": 53,
+      "per_model_predictions": {
+        "clip_vit_b32": "horned viper, cerastes, sand viper, horned asp, Cerastes cornutus",
+        "clip_vit_l14_336": "horned viper, cerastes, sand viper, horned asp, Cerastes cornutus",
+        "siglip_so400m_384": "horned viper, cerastes, sand viper, horned asp, Cerastes cornutus"
+      }
+    },
+    {
+      "rank": 31,
+      "filename": "n03444034_8415.JPEG",
+      "noisy_label": "Ibizan hound, Ibizan Podenco",
+      "true_label": "go-kart",
+      "ensemble_noise_score": 15.4353,
+      "annotated_label_prob": 0.0,
+      "true_label_prob": 0.99987,
+      "annotated_rank": 58,
+      "per_model_predictions": {
+        "clip_vit_b32": "go-kart",
+        "clip_vit_l14_336": "go-kart",
+        "siglip_so400m_384": "go-kart"
+      }
+    },
+    {
+      "rank": 32,
+      "filename": "n04548362_37677.JPEG",
+      "noisy_label": "bolete",
+      "true_label": "wallet, billfold, notecase, pocketbook",
+      "ensemble_noise_score": 15.1758,
+      "annotated_label_prob": 0.0,
+      "true_label_prob": 0.998091,
+      "annotated_rank": 63,
+      "per_model_predictions": {
+        "clip_vit_b32": "wallet, billfold, notecase, pocketbook",
+        "clip_vit_l14_336": "wallet, billfold, notecase, pocketbook",
+        "siglip_so400m_384": "wallet, billfold, notecase, pocketbook"
+      }
+    },
+    {
+      "rank": 33,
+      "filename": "n03444034_5021.JPEG",
+      "noisy_label": "stingray",
+      "true_label": "go-kart",
+      "ensemble_noise_score": 15.1454,
+      "annotated_label_prob": 0.0,
+      "true_label_prob": 0.999634,
+      "annotated_rank": 62,
+      "per_model_predictions": {
+        "clip_vit_b32": "go-kart",
+        "clip_vit_l14_336": "go-kart",
+        "siglip_so400m_384": "go-kart"
+      }
+    },
+    {
+      "rank": 34,
+      "filename": "n01498041_7801.JPEG",
+      "noisy_label": "Ibizan hound, Ibizan Podenco",
+      "true_label": "stingray",
+      "ensemble_noise_score": 15.0137,
+      "annotated_label_prob": 0.0,
+      "true_label_prob": 0.959055,
+      "annotated_rank": 77,
+      "per_model_predictions": {
+        "clip_vit_b32": "stingray",
+        "clip_vit_l14_336": "stingray",
+        "siglip_so400m_384": "stingray"
+      }
+    },
+    {
+      "rank": 35,
+      "filename": "n07753275_1559.JPEG",
+      "noisy_label": "swing",
+      "true_label": "pineapple, ananas",
+      "ensemble_noise_score": 14.9272,
+      "annotated_label_prob": 0.0,
+      "true_label_prob": 0.971897,
+      "annotated_rank": 69,
+      "per_model_predictions": {
+        "clip_vit_b32": "pineapple, ananas",
+        "clip_vit_l14_336": "pineapple, ananas",
+        "siglip_so400m_384": "pineapple, ananas"
+      }
+    },
+    {
+      "rank": 36,
+      "filename": "n03325584_10680.JPEG",
+      "noisy_label": "ptarmigan",
+      "true_label": "feather boa, boa",
+      "ensemble_noise_score": 14.912,
+      "annotated_label_prob": 0.0,
+      "true_label_prob": 0.997459,
+      "annotated_rank": 83,
+      "per_model_predictions": {
+        "clip_vit_b32": "feather boa, boa",
+        "clip_vit_l14_336": "feather boa, boa",
+        "siglip_so400m_384": "feather boa, boa"
+      }
+    },
+    {
+      "rank": 37,
+      "filename": "n04371774_5827.JPEG",
+      "noisy_label": "English springer, English springer spaniel",
+      "true_label": "swing",
+      "ensemble_noise_score": 14.8912,
+      "annotated_label_prob": 0.0,
+      "true_label_prob": 0.927952,
+      "annotated_rank": 95,
+      "per_model_predictions": {
+        "clip_vit_b32": "swing",
+        "clip_vit_l14_336": "swing",
+        "siglip_so400m_384": "swing"
+      }
+    },
+    {
+      "rank": 38,
+      "filename": "n02106030_7554.JPEG",
+      "noisy_label": "stingray",
+      "true_label": "collie",
+      "ensemble_noise_score": 14.8676,
+      "annotated_label_prob": 0.0,
+      "true_label_prob": 0.968606,
+      "annotated_rank": 80,
+      "per_model_predictions": {
+        "clip_vit_b32": "collie",
+        "clip_vit_l14_336": "collie",
+        "siglip_so400m_384": "collie"
+      }
+    },
+    {
+      "rank": 39,
+      "filename": "n03930630_19004.JPEG",
+      "noisy_label": "Old English sheepdog, bobtail",
+      "true_label": "pickup, pickup truck",
+      "ensemble_noise_score": 14.7695,
+      "annotated_label_prob": 0.0,
+      "true_label_prob": 0.999648,
+      "annotated_rank": 54,
+      "per_model_predictions": {
+        "clip_vit_b32": "pickup, pickup truck",
+        "clip_vit_l14_336": "pickup, pickup truck",
+        "siglip_so400m_384": "pickup, pickup truck"
+      }
+    },
+    {
+      "rank": 40,
+      "filename": "n02328150_15419.JPEG",
+      "noisy_label": "chiton, coat-of-mail shell, sea cradle, polyplacophore",
+      "true_label": "Angora, Angora rabbit",
+      "ensemble_noise_score": 14.6995,
+      "annotated_label_prob": 0.0,
+      "true_label_prob": 0.999575,
+      "annotated_rank": 29,
+      "per_model_predictions": {
+        "clip_vit_b32": "Angora, Angora rabbit",
+        "clip_vit_l14_336": "Angora, Angora rabbit",
+        "siglip_so400m_384": "Angora, Angora rabbit"
+      }
+    },
+    {
+      "rank": 41,
+      "filename": "n04493381_7677.JPEG",
+      "noisy_label": "black and gold garden spider, Argiope aurantia",
+      "true_label": "tub, vat",
+      "ensemble_noise_score": 14.3641,
+      "annotated_label_prob": 1e-06,
+      "true_label_prob": 0.974509,
+      "annotated_rank": 96,
+      "per_model_predictions": {
+        "clip_vit_b32": "tub, vat",
+        "clip_vit_l14_336": "tub, vat",
+        "siglip_so400m_384": "tub, vat"
+      }
+    },
+    {
+      "rank": 42,
+      "filename": "n04596742_11751.JPEG",
+      "noisy_label": "harvestman, daddy longlegs, Phalangium opilio",
+      "true_label": "wok",
+      "ensemble_noise_score": 14.147,
+      "annotated_label_prob": 1e-06,
+      "true_label_prob": 0.991569,
+      "annotated_rank": 66,
+      "per_model_predictions": {
+        "clip_vit_b32": "wok",
+        "clip_vit_l14_336": "wok",
+        "siglip_so400m_384": "wok"
+      }
+    },
+    {
+      "rank": 43,
+      "filename": "n04344873_14045.JPEG",
+      "noisy_label": "siamang, Hylobates syndactylus, Symphalangus syndactylus",
+      "true_label": "studio couch, day bed",
+      "ensemble_noise_score": 13.8323,
+      "annotated_label_prob": 1e-06,
+      "true_label_prob": 0.987182,
+      "annotated_rank": 89,
+      "per_model_predictions": {
+        "clip_vit_b32": "studio couch, day bed",
+        "clip_vit_l14_336": "studio couch, day bed",
+        "siglip_so400m_384": "studio couch, day bed"
+      }
+    },
+    {
+      "rank": 44,
+      "filename": "n07754684_18594.JPEG",
+      "noisy_label": "container ship, containership, container vessel",
+      "true_label": "jackfruit, jak, jack",
+      "ensemble_noise_score": 13.2007,
+      "annotated_label_prob": 2e-06,
+      "true_label_prob": 0.98616,
+      "annotated_rank": 70,
+      "per_model_predictions": {
+        "clip_vit_b32": "jackfruit, jak, jack",
+        "clip_vit_l14_336": "jackfruit, jak, jack",
+        "siglip_so400m_384": "jackfruit, jak, jack"
+      }
+    },
+    {
+      "rank": 45,
+      "filename": "n04200800_13215.JPEG",
+      "noisy_label": "black and gold garden spider, Argiope aurantia",
+      "true_label": "shoe shop, shoe-shop, shoe store",
+      "ensemble_noise_score": 13.1588,
+      "annotated_label_prob": 2e-06,
+      "true_label_prob": 0.873277,
+      "annotated_rank": 97,
+      "per_model_predictions": {
+        "clip_vit_b32": "shoe shop, shoe-shop, shoe store",
+        "clip_vit_l14_336": "shoe shop, shoe-shop, shoe store",
+        "siglip_so400m_384": "shoe shop, shoe-shop, shoe store"
+      }
+    },
+    {
+      "rank": 46,
+      "filename": "n03095699_26813.JPEG",
+      "noisy_label": "chiton, coat-of-mail shell, sea cradle, polyplacophore",
+      "true_label": "container ship, containership, container vessel",
+      "ensemble_noise_score": 13.0281,
+      "annotated_label_prob": 2e-06,
+      "true_label_prob": 0.995644,
+      "annotated_rank": 17,
+      "per_model_predictions": {
+        "clip_vit_b32": "container ship, containership, container vessel",
+        "clip_vit_l14_336": "container ship, containership, container vessel",
+        "siglip_so400m_384": "container ship, containership, container vessel"
+      }
+    },
+    {
+      "rank": 47,
+      "filename": "n04201297_759.JPEG",
+      "noisy_label": "warthog",
+      "true_label": "shoji",
+      "ensemble_noise_score": 12.6102,
+      "annotated_label_prob": 3e-06,
+      "true_label_prob": 0.789872,
+      "annotated_rank": 97,
+      "per_model_predictions": {
+        "clip_vit_b32": "kimono",
+        "clip_vit_l14_336": "shoji",
+        "siglip_so400m_384": "shoji"
+      }
+    },
+    {
+      "rank": 48,
+      "filename": "n04201297_5915.JPEG",
+      "noisy_label": "amphibian, amphibious vehicle",
+      "true_label": "shoji",
+      "ensemble_noise_score": 12.1044,
+      "annotated_label_prob": 4e-06,
+      "true_label_prob": 0.660909,
+      "annotated_rank": 93,
+      "per_model_predictions": {
+        "clip_vit_b32": "kimono",
+        "clip_vit_l14_336": "kimono",
+        "siglip_so400m_384": "shoji"
+      }
+    },
+    {
+      "rank": 49,
+      "filename": "n07584110_7415.JPEG",
+      "noisy_label": "container ship, containership, container vessel",
+      "true_label": "consomme",
+      "ensemble_noise_score": 11.8413,
+      "annotated_label_prob": 7e-06,
+      "true_label_prob": 0.993078,
+      "annotated_rank": 32,
+      "per_model_predictions": {
+        "clip_vit_b32": "consomme",
+        "clip_vit_l14_336": "consomme",
+        "siglip_so400m_384": "consomme"
+      }
+    },
+    {
+      "rank": 50,
+      "filename": "n03759954_18744.JPEG",
+      "noisy_label": "English springer, English springer spaniel",
+      "true_label": "microphone, mike",
+      "ensemble_noise_score": 10.9902,
+      "annotated_label_prob": 1e-05,
+      "true_label_prob": 0.590719,
+      "annotated_rank": 92,
+      "per_model_predictions": {
+        "clip_vit_b32": "microphone, mike",
+        "clip_vit_l14_336": "horned viper, cerastes, sand viper, horned asp, Cerastes cornutus",
+        "siglip_so400m_384": "microphone, mike"
+      }
+    }
+  ],
+  "borderline_clean_51_to_60": [
+    {
+      "rank": 51,
+      "filename": "n09246464_76807.JPEG",
+      "annotation_cls": "cliff, drop, drop-off",
+      "top1_cls": "daisy",
+      "noise_score": 1.7473,
+      "ann_prob": 0.127032,
+      "top1_prob": 0.729049
+    },
+    {
+      "rank": 52,
+      "filename": "n02086646_6490.JPEG",
+      "annotation_cls": "Blenheim spaniel",
+      "top1_cls": "clumber, clumber spaniel",
+      "noise_score": 0.326,
+      "ann_prob": 0.412807,
+      "top1_prob": 0.571887
+    },
+    {
+      "rank": 53,
+      "filename": "n01729977_7800.JPEG",
+      "annotation_cls": "green snake, grass snake",
+      "top1_cls": "feather boa, boa",
+      "noise_score": 0.1355,
+      "ann_prob": 0.344124,
+      "top1_prob": 0.394076
+    },
+    {
+      "rank": 54,
+      "filename": "n04372370_10621.JPEG",
+      "annotation_cls": "switch, electric switch, electrical switch",
+      "top1_cls": "switch, electric switch, electrical switch",
+      "noise_score": 0.0,
+      "ann_prob": 0.863577,
+      "top1_prob": 0.863577
+    },
+    {
+      "rank": 55,
+      "filename": "n01843065_5830.JPEG",
+      "annotation_cls": "jacamar",
+      "top1_cls": "jacamar",
+      "noise_score": 0.0,
+      "ann_prob": 0.999985,
+      "top1_prob": 0.999985
+    },
+    {
+      "rank": 56,
+      "filename": "n03314780_18155.JPEG",
+      "annotation_cls": "face powder",
+      "top1_cls": "face powder",
+      "noise_score": 0.0,
+      "ann_prob": 0.994788,
+      "top1_prob": 0.994788
+    },
+    {
+      "rank": 57,
+      "filename": "n03314780_5949.JPEG",
+      "annotation_cls": "face powder",
+      "top1_cls": "face powder",
+      "noise_score": 0.0,
+      "ann_prob": 0.959771,
+      "top1_prob": 0.959771
+    },
+    {
+      "rank": 58,
+      "filename": "n07714571_15284.JPEG",
+      "annotation_cls": "head cabbage",
+      "top1_cls": "head cabbage",
+      "noise_score": 0.0,
+      "ann_prob": 0.999399,
+      "top1_prob": 0.999399
+    },
+    {
+      "rank": 59,
+      "filename": "n04146614_4998.JPEG",
+      "annotation_cls": "school bus",
+      "top1_cls": "school bus",
+      "noise_score": 0.0,
+      "ann_prob": 0.999723,
+      "top1_prob": 0.999723
+    },
+    {
+      "rank": 60,
+      "filename": "n04532106_2713.JPEG",
+      "annotation_cls": "vestment",
+      "top1_cls": "vestment",
+      "noise_score": 0.0,
+      "ann_prob": 0.999704,
+      "top1_prob": 0.999704
+    }
+  ]
+}
